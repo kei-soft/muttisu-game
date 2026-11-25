@@ -146,6 +146,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="docs/screenshots/21-muttisu-crew.png" width="100%" alt="물티슈 크루"><br>
 <b>21 · 물티슈 크루</b><br>
 <sub>우주선에 숨어든 임포스터 물티슈를 찾아내는 탑다운 파티 게임 (봇 6~12명, 임무 · 긴급 회의 · 투표 · 사보타지)</sub>
 </td>
