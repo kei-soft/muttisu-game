@@ -2,7 +2,7 @@
 
 # 🧻 물티슈 ARCADE
 
-**HTML GAME STATION** — 브라우저에서 바로 즐기는 20개의 아케이드 게임
+**HTML GAME STATION** — 브라우저에서 바로 즐기는 23개의 아케이드 게임
 
 
 [![Play](https://img.shields.io/badge/▶_지금_바로_플레이-00E5FF?style=for-the-badge)](https://kei-soft.github.io/muttisu-game/)
@@ -15,7 +15,7 @@
 ## 소개
 
 레트로 아케이드 감성의 HTML 게임 모음입니다.
-슈팅, 생존, 리듬, 채굴, 퍼즐까지 장르별로 20개의 게임이 들어 있고,
+슈팅, 생존, 리듬, 채굴, 퍼즐, 경영 등 다양한 장르의 게임 23개를 모았습니다.
 런처에서 원하는 게임을 골라 바로 실행할 수 있습니다.
 
 - 사이드바에서 게임 선택 · 이름 검색
@@ -146,9 +146,21 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="docs/screenshots/20-bunker-descent.png" width="100%" alt="벙커하강"><br>
+<b>20 · 벙커하강</b><br>
+<sub>어두운 벙커에서 좀비를 물리치고 코인으로 장비를 강화해 30번째 방의 보스에 도전하는 생존 게임</sub>
+</td>
+<td width="50%" valign="top">
 <img src="docs/screenshots/21-muttisu-crew.png" width="100%" alt="물티슈 크루"><br>
 <b>21 · 물티슈 크루</b><br>
 <sub>우주선에 숨어든 임포스터 물티슈를 찾아내는 탑다운 파티 게임 (봇 6~12명, 임무 · 긴급 회의 · 투표 · 사보타지)</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/screenshots/22-egg-peeling-factory.png" width="100%" alt="계란 까기 공장"><br>
+<b>22 · 계란 까기 공장</b><br>
+<sub>계란을 톡톡 두드려 껍질을 벗기고, 판매 수익으로 포장과 출하를 자동화해 계란 10만 개 판매에 도전하는 경영 게임</sub>
 </td>
 <td width="50%" valign="top"></td>
 </tr>
