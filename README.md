@@ -2,7 +2,7 @@
 
 # 🧻 물티슈 ARCADE
 
-**HTML GAME STATION** — 브라우저에서 바로 즐기는 23개의 아케이드 게임
+**HTML GAME STATION** — 브라우저에서 바로 즐기는 24개의 아케이드 게임
 
 
 [![Play](https://img.shields.io/badge/▶_지금_바로_플레이-00E5FF?style=for-the-badge)](https://kei-soft.github.io/muttisu-game/)
@@ -15,7 +15,7 @@
 ## 소개
 
 레트로 아케이드 감성의 HTML 게임 모음입니다.
-슈팅, 생존, 리듬, 채굴, 퍼즐, 경영 등 다양한 장르의 게임 23개를 모았습니다.
+슈팅, 생존, 리듬, 채굴, 퍼즐, 경영, 청소 등 다양한 장르의 게임 24개를 모았습니다.
 런처에서 원하는 게임을 골라 바로 실행할 수 있습니다.
 
 - 사이드바에서 게임 선택 · 이름 검색
@@ -162,6 +162,10 @@
 <b>22 · 계란 까기 공장</b><br>
 <sub>계란을 톡톡 두드려 껍질을 벗기고, 판매 수익으로 포장과 출하를 자동화해 계란 10만 개 판매에 도전하는 경영 게임</sub>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<img src="docs/screenshots/23-snack-cleanup.png" width="100%" alt="과자봉지 대청소"><br>
+<b>23 · 과자봉지 대청소</b><br>
+<sub>백화점 바닥에 흩뿌려진 과자봉지를 청소기로 빨아들여 팔고, 업그레이드와 청소 로봇으로 6개 매장을 개방하는 청소 성장 게임</sub>
+</td>
 </tr>
 </table>
