@@ -2,7 +2,7 @@
 
 # 🧻 물티슈 ARCADE
 
-**HTML GAME STATION** — 브라우저에서 바로 즐기는 26개의 아케이드 게임
+**HTML GAME STATION** — 브라우저에서 바로 즐기는 27개의 아케이드 게임
 
 
 [![Play](https://img.shields.io/badge/▶_지금_바로_플레이-00E5FF?style=for-the-badge)](https://kei-soft.github.io/muttisu-game/)
@@ -15,7 +15,7 @@
 ## 소개
 
 레트로 아케이드 감성의 HTML 게임 모음입니다.
-슈팅, 생존, 리듬, 채굴, 퍼즐, 경영, 청소, RPG 등 다양한 장르의 게임 26개를 모았습니다.
+슈팅, 생존, 리듬, 채굴, 퍼즐, 경영, 청소, RPG, 클리커 등 다양한 장르의 게임 27개를 모았습니다.
 런처에서 원하는 게임을 골라 바로 실행할 수 있습니다.
 
 - 사이드바에서 게임 선택 · 이름 검색
@@ -178,6 +178,13 @@
 <img src="docs/screenshots/25-rooftop-overwatch.png" width="100%" alt="옥상 엄호"><br>
 <b>25 · 옥상 엄호</b><br>
 <sub>아래 거리에서 싸우는 아군 소대를 옥상에서 저격으로 지원하는 실사풍 3D 게임 (작전 5개 · 끝없는 방어 · 장비 강화 · 탄환 카메라)</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/screenshots/26-mwo.png" width="100%" alt="뭐"><br>
+<b>26 · 뭐</b><br>
+<sub>하얀 바탕의 '뭐'를 누르면 커졌다가 하나씩 늘어나는 병맛 클리커, 누를 때마다 다른 목소리로 "뭐"라고 말하고 300개가 되면 하나로 합쳐져 합창한다</sub>
 </td>
 </tr>
 </table>
